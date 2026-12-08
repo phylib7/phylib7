@@ -16,8 +16,8 @@ I am Mohammad Haris, a Ph.D. Candidate under the supervision of Prof. Naushad Al
 
 ## Research Interests
 
--Computational Social Science
 - Digital Libraries
+- Computational Social Science
 - Recommender Systems
 - Information Behaviour
 - Machine Learning
