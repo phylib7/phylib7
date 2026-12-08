@@ -10,7 +10,10 @@ I am Mohammad Haris, a Ph.D. Candidate under the supervision of Prof. Naushad Al
   <img src="https://img.shields.io/badge/Focus-Recommender%20Systems-0A7EA4?style=flat-square" alt="Focus badge">
 </p>
 
-
+## Links
+- Curriculum Vitae: https://drive.google.com/file/d/1nC7BdNWIavm8vyvMfkSqdEzkU3pTFRdx/view?usp=sharing
+- Google Scholar:https://scholar.google.com/citations?user=w_vz188AAAAJ&hl=en&authuser=1
+- LinkedIn: https://www.linkedin.com/in/mohammad-haris-08002b166/
 
 ## Research Interests
 
