@@ -5,7 +5,6 @@ I am Mohammad Haris, a Ph.D. Candidate under the supervision of Prof. Naushad Al
 
 <p align="left">
   <a href="mailto:mharis.research@gmail.com"><img src="https://img.shields.io/badge/Email-Personal-informational?style=flat-square&logo=gmail" alt="Personal email"></a>
-  <a href="mailto:mharis2@myamu.ac.in"><img src="https://img.shields.io/badge/Email-AMU-blue?style=flat-square&logo=gmail" alt="Institutional email"></a>
   <img src="https://img.shields.io/badge/Role-Ph.D.%20Candidate-success?style=flat-square" alt="Role badge">
   <img src="https://img.shields.io/badge/Focus-Recommender%20Systems-0A7EA4?style=flat-square" alt="Focus badge">
 </p>
